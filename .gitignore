@@ -1,0 +1,7 @@
+/.staging/
+*.zip
+*.sha256
+*.dll
+*.pdb
+*.exe
+*.log
