@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "14bb9567-bde1-4b37-8e38-9543d01c3459",
+    "name": "Jellyfin Studio",
+    "owner": "Jellyfin Studio Project",
+    "category": "General",
+    "overview": "Studio modules, diagnostics, and recovery",
+    "description": "Central administration for Jellyfin Studio.",
+    "imageUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/studio.png",
+    "versions": [
+      {
+        "version": "0.1.1.0",
+        "changelog": "- Added original Jellyfin Studio artwork for the installed plugin and catalog.\r\n- Added verified plugin packages with SHA-256 sidecars and Jellyfin-compatible catalog manifests.\r\n- Added private build and release workflows and separate stable and experimental feeds.\r\n- Enabled native Jellyfin updates for catalog-managed Studio installations.\n\nLicensed under GPL-3.0-only. Corresponding source: https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-source.zip",
+        "targetAbi": "12.1.0",
+        "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip",
+        "checksum": "4a762ae78546b66c9b6cb1e89be7d3d9",
+        "timestamp": "2026-12-09T20:09:53Z"
+      }
+    ]
+  }
+]
