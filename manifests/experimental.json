@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "guid": "14bb9567-bde1-4b37-8e38-9543d01c3459",
+    "name": "Jellyfin Studio",
+    "owner": "Jellyfin Studio Project",
+    "category": "General",
+    "overview": "Studio modules, diagnostics, and recovery",
+    "description": "Central administration for Jellyfin Studio.",
+    "imageUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/studio.png",
+    "versions": [
+      {
+        "version": "0.2.0.4",
+        "changelog": "Experimental build 0.2.0-exp.4. \n\n- Added Studio Premieres, persistent release schedules, private staging, and verification through Jellyfin indexing.\r\n- Added a release calendar and optional premiere rows and item banners for a verified Jellyfin Web 12.1 build.\r\n- Added the Library Completion Center, editable inventories and missing-content CSV export.\r\n- Added custom series inventories and the Daz Games season-year template, with Shorts and livestreams excluded by default.",
+        "targetAbi": "12.1.0",
+        "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip",
+        "checksum": "7d7a67363e544f2a46518b0520b29727",
+        "timestamp": "2026-12-09T21:08:07Z"
+      }
+    ]
+  }
+]
