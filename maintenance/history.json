@@ -1,0 +1,1021 @@
+{
+  "v0.1.1": {
+    "channel": "stable",
+    "entry": {
+      "version": "0.1.1.0",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip",
+      "checksum": "4a762ae78546b66c9b6cb1e89be7d3d9",
+      "timestamp": "2026-12-09T20:09:53Z"
+    },
+    "dist": {
+      "id": 475767247,
+      "published_at": "2026-12-09T20:18:04Z",
+      "created_at": "2026-12-09T20:15:31Z",
+      "name": "Jellyfin Studio v0.1.1",
+      "prerelease": false,
+      "commit": "eb697f38f02a9bc765c0c66dd165d3730e626ada",
+      "assets": {
+        "GPL-3.0.txt": {
+          "id": 857082712,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/GPL-3.0.txt",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "size": 35149
+        },
+        "Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip": {
+          "id": 857082756,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip",
+          "sha256": "9c05738ae0fa64ebd5665e7aaa05e86a350b49bf6b1a0ef46284e687a9a74168",
+          "size": 1287986
+        },
+        "Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 857082812,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "380ecd3edea9395cc64632c7a78d41796f10e5513f9d05e3ae1143ab9aa54563",
+          "size": 113
+        },
+        "studio.png": {
+          "id": 857082868,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.1.1/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 475764195,
+      "published_at": "2026-12-09T20:15:27Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.1.1 source",
+      "prerelease": false,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.1.1-source.zip": {
+          "id": 857072180,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-source.zip",
+          "sha256": "2d95fb87af78d297c7cdc7f97f5569e40f81437fe8264212d05bfd572624db49",
+          "size": 1299953
+        },
+        "Jellyfin-Studio-0.1.1-source.zip.sha256": {
+          "id": 857072248,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.1.1/Jellyfin-Studio-0.1.1-source.zip.sha256",
+          "sha256": "5bb60b5abf19c5bd887a965411d7a5a734830a2d9b8e61eef83fdf21fe6796ce",
+          "size": 100
+        }
+      }
+    },
+    "original": {
+      "catalog": "71f4d058f47dd7d80d04bb74f4caeb263f94bbe9b6cc92ceecec1f755656b722",
+      "dist": "17e0a7854b47df6220692b0987b3caefad81aacf0af7d94b87b768db6b83f258",
+      "src": "9cda1e60168f044f00b093f8fe7334c95f870afc606c71dc0e5578c8ffe38e23"
+    }
+  },
+  "v0.2.0-exp.15": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.15",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-for-Jellyfin-12.4.0.zip",
+      "checksum": "1e198de927e93988a851d2f1a9c0dcf8",
+      "timestamp": "2026-12-20T01:28:10Z"
+    },
+    "dist": {
+      "id": 489626113,
+      "published_at": "2026-12-20T02:00:55Z",
+      "created_at": "2026-12-19T18:44:36Z",
+      "name": "Jellyfin Studio v0.2.0-exp.15",
+      "prerelease": true,
+      "commit": "359abc9286dfdc861e9dcc04488229dee4892c5e",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.15-for-Jellyfin-12.4.0.zip": {
+          "id": 908615897,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-for-Jellyfin-12.4.0.zip",
+          "sha256": "cc3f7af1afdfb2a8a03327d66b93a1dca3e89c27a31a5bb198342ebf653354c2",
+          "size": 1440099
+        },
+        "Jellyfin-Studio-0.2.0-exp.15-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 908615964,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "18a0c9fa367bad192183e13f3a3417a4130cc5dea826bf78f4652f59d6193bc7",
+          "size": 120
+        },
+        "Jellyfin-Studio-0.2.0-exp.15-release-notes.md": {
+          "id": 908616016,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-release-notes.md",
+          "sha256": "52b79caad6443a680589be610f11762dbd8b2947605eb3db4cf5736741a232d2",
+          "size": 1203
+        },
+        "PremiereProtection.md": {
+          "id": 908616121,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/PremiereProtection.md",
+          "sha256": "df93ed6c5e6289143efae07b2a78707bcb113e3861fd1b14f7d80d69bbfcf305",
+          "size": 8227
+        },
+        "Restore-StudioLock.ps1": {
+          "id": 908616088,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/Restore-StudioLock.ps1",
+          "sha256": "bd650a762ab69b2969883591725fadc63a7ecb95f75fce6e0b2faf61c6c103d0",
+          "size": 3864
+        },
+        "SHA256SUMS.txt": {
+          "id": 908616207,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/SHA256SUMS.txt",
+          "sha256": "3f669e88f49c40b91f7fcdef07ff1784cd722ba83d37840d47d42a9307fd6571",
+          "size": 715
+        },
+        "studio.png": {
+          "id": 908616036,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        },
+        "StudioLock-Proof-of-Concept.md": {
+          "id": 908616174,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.15/StudioLock-Proof-of-Concept.md",
+          "sha256": "7512198ef13bef53e81f302bac35abb5a44d387c4fcebfaa57951bef631dfc0f",
+          "size": 5730
+        }
+      }
+    },
+    "src": {
+      "id": 489626071,
+      "published_at": "2026-12-20T02:00:53Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.15 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.15-source.zip": {
+          "id": 908615742,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-source.zip",
+          "sha256": "84a976c15091e8fa6a682fbc0a08de237c63bae2b52f5972e5217b45196f5228",
+          "size": 1468309
+        },
+        "Jellyfin-Studio-0.2.0-exp.15-source.zip.sha256": {
+          "id": 908615810,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.15/Jellyfin-Studio-0.2.0-exp.15-source.zip.sha256",
+          "sha256": "9267608c11e754e1d56d283939fd91d6aee160db3ab57089285b79b7c83918a2",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "52b79caad6443a680589be610f11762dbd8b2947605eb3db4cf5736741a232d2",
+      "dist": "52b79caad6443a680589be610f11762dbd8b2947605eb3db4cf5736741a232d2",
+      "src": "58e580c96565ee188c349233faa6f8f4d0182c13e542307f1c26f98fbcbc234a"
+    }
+  },
+  "v0.2.0-exp.14": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.14",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-for-Jellyfin-12.4.0.zip",
+      "checksum": "9e47e1f09104c727ee44c1261c23ead4",
+      "timestamp": "2026-12-19T17:58:16Z"
+    },
+    "dist": {
+      "id": 489349184,
+      "published_at": "2026-12-19T18:44:31Z",
+      "created_at": "2026-12-19T17:34:40Z",
+      "name": "Jellyfin Studio v0.2.0-exp.14",
+      "prerelease": true,
+      "commit": "6e2677fe7701f04bb6f697570a20bf060163bba7",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.14-for-Jellyfin-12.4.0.zip": {
+          "id": 907244432,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-for-Jellyfin-12.4.0.zip",
+          "sha256": "df5c30d1473b621ff10fc77f85c474f8b0bf8c6bd08249969ea8d82a9785130b",
+          "size": 1434631
+        },
+        "Jellyfin-Studio-0.2.0-exp.14-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 907244491,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "495b78d94b82cc046d630438ca7bd7dece3837822316873e0dd523da8424f5dd",
+          "size": 120
+        },
+        "Jellyfin-Studio-0.2.0-exp.14-release-notes.md": {
+          "id": 907244534,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-release-notes.md",
+          "sha256": "23e520b154c0eb1f075a059e995c12ea364ee8e3ac794b3d47da5437f8321783",
+          "size": 952
+        },
+        "PremiereProtection.md": {
+          "id": 907244645,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/PremiereProtection.md",
+          "sha256": "df93ed6c5e6289143efae07b2a78707bcb113e3861fd1b14f7d80d69bbfcf305",
+          "size": 8227
+        },
+        "Restore-StudioLock.ps1": {
+          "id": 907244624,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/Restore-StudioLock.ps1",
+          "sha256": "bd650a762ab69b2969883591725fadc63a7ecb95f75fce6e0b2faf61c6c103d0",
+          "size": 3864
+        },
+        "SHA256SUMS.txt": {
+          "id": 907244719,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/SHA256SUMS.txt",
+          "sha256": "a8e53fecb1eaa2ec9948d9a1dbac5c858862fd9aede161a434bb9b540896d865",
+          "size": 715
+        },
+        "studio.png": {
+          "id": 907244568,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        },
+        "StudioLock-Proof-of-Concept.md": {
+          "id": 907244674,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.14/StudioLock-Proof-of-Concept.md",
+          "sha256": "7512198ef13bef53e81f302bac35abb5a44d387c4fcebfaa57951bef631dfc0f",
+          "size": 5730
+        }
+      }
+    },
+    "src": {
+      "id": 489349145,
+      "published_at": "2026-12-19T18:44:29Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.14 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.14-source.zip": {
+          "id": 907244271,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-source.zip",
+          "sha256": "08d8a6b25e54786e2e3a97854b188f735d467b7275abe8db892ea6d3d2bf288f",
+          "size": 1461359
+        },
+        "Jellyfin-Studio-0.2.0-exp.14-source.zip.sha256": {
+          "id": 907244340,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.14/Jellyfin-Studio-0.2.0-exp.14-source.zip.sha256",
+          "sha256": "13e674b75c6082001780640d677cc1907ff955ad8250ddd330cb75b4f12e56a6",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "2ce4f35a4df1d19a953bfbfe5a3d7289bd7c20df779a30a18e55dac046414414",
+      "dist": "23e520b154c0eb1f075a059e995c12ea364ee8e3ac794b3d47da5437f8321783",
+      "src": "85bda7be4eb8a521bc2fb140aca9bfb285e32c4c51595964d03450f1ff248932"
+    }
+  },
+  "v0.2.0-exp.13": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.13",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-for-Jellyfin-12.4.0.zip",
+      "checksum": "e5f6901b6965d6f9a763bbd4f8b6bc1a",
+      "timestamp": "2026-12-19T17:05:53Z"
+    },
+    "dist": {
+      "id": 489297951,
+      "published_at": "2026-12-19T17:34:35Z",
+      "created_at": "2026-12-13T17:00:46Z",
+      "name": "Jellyfin Studio v0.2.0-exp.13",
+      "prerelease": true,
+      "commit": "e8cfd1fa68878efec02eb831d5bfbdb25d40e23e",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.13-for-Jellyfin-12.4.0.zip": {
+          "id": 906986616,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-for-Jellyfin-12.4.0.zip",
+          "sha256": "67c2fddc2c84a891e029593f22c4c6df1709adaaf9e2f1302f0691f4333fd52f",
+          "size": 1433843
+        },
+        "Jellyfin-Studio-0.2.0-exp.13-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 906986674,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "309090824fe8fc9e5b485351a02736397b24e5b39f9bc3bda7116c956af05a53",
+          "size": 120
+        },
+        "Jellyfin-Studio-0.2.0-exp.13-release-notes.md": {
+          "id": 906986723,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-release-notes.md",
+          "sha256": "523259f4fcd71894184a54999bd9153ae0f2afb0b79c37366c14c0b05cde908c",
+          "size": 6533
+        },
+        "PremiereProtection.md": {
+          "id": 906986845,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/PremiereProtection.md",
+          "sha256": "df93ed6c5e6289143efae07b2a78707bcb113e3861fd1b14f7d80d69bbfcf305",
+          "size": 8227
+        },
+        "Restore-StudioLock.ps1": {
+          "id": 906986813,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/Restore-StudioLock.ps1",
+          "sha256": "bd650a762ab69b2969883591725fadc63a7ecb95f75fce6e0b2faf61c6c103d0",
+          "size": 3864
+        },
+        "SHA256SUMS.txt": {
+          "id": 906986953,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/SHA256SUMS.txt",
+          "sha256": "713ff785dbc1554dc9cc6007a49f861148afc601803a16e15ddfeea85e0ddfa9",
+          "size": 715
+        },
+        "studio.png": {
+          "id": 906986761,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        },
+        "StudioLock-Proof-of-Concept.md": {
+          "id": 906986905,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.13/StudioLock-Proof-of-Concept.md",
+          "sha256": "a8e2d23955b84868a42eed7b83f9913a8f793ad6656f15dd659e487c3e64375b",
+          "size": 5729
+        }
+      }
+    },
+    "src": {
+      "id": 489297909,
+      "published_at": "2026-12-19T17:34:33Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.13 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.13-source.zip": {
+          "id": 906986401,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-source.zip",
+          "sha256": "21bc21a190ea670835967d911e139d598b6e30da3000f36ba43eb08332da6b7c",
+          "size": 1454449
+        },
+        "Jellyfin-Studio-0.2.0-exp.13-source.zip.sha256": {
+          "id": 906986482,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.13/Jellyfin-Studio-0.2.0-exp.13-source.zip.sha256",
+          "sha256": "fe6d11047df4d5863d440fed41d27e5ac149a390ec9ebc24d445d8f4484f715f",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "4a9ad27cbaac4b4cc8fc0d030beb2a349bbe5a225956e8294ef8713c89efdcb1",
+      "dist": "523259f4fcd71894184a54999bd9153ae0f2afb0b79c37366c14c0b05cde908c",
+      "src": "9762a0dd8dbd4da0f3a10531f2e1116514cf9726ffe6b17d9177d455a5f6a108"
+    }
+  },
+  "v0.2.0-exp.12": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.12",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-for-Jellyfin-12.4.0.zip",
+      "checksum": "a706f5b9f0a9083ce1e2ca175d7585a8",
+      "timestamp": "2026-12-13T16:41:28Z"
+    },
+    "dist": {
+      "id": 480618334,
+      "published_at": "2026-12-13T17:00:41Z",
+      "created_at": "2026-12-13T15:50:59Z",
+      "name": "Jellyfin Studio v0.2.0-exp.12",
+      "prerelease": true,
+      "commit": "75f1404617ce4ba5bbfdcfc3a65e7ecbbeb043c7",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.12-for-Jellyfin-12.4.0.zip": {
+          "id": 875508308,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-for-Jellyfin-12.4.0.zip",
+          "sha256": "ac55ad49c4923fe7181dc9d3ff16caf009af25b5ba7de74b42259e9dc2e830c5",
+          "size": 1424753
+        },
+        "Jellyfin-Studio-0.2.0-exp.12-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 875508435,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "520e2fccf93a699a41c86a6095c8c669e906a7b21dc87142645ca759971abc1e",
+          "size": 120
+        },
+        "Jellyfin-Studio-0.2.0-exp.12-release-notes.md": {
+          "id": 875508485,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-release-notes.md",
+          "sha256": "988c1edde6349da10ff37d5727f10f15de1b39e50332acf8b150041d029cdcd8",
+          "size": 4425
+        },
+        "PremiereProtection.md": {
+          "id": 875508673,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/PremiereProtection.md",
+          "sha256": "5a62df7106ff732916add33135dfd0087cd2f288e2b7d13d639af116a364fac2",
+          "size": 8380
+        },
+        "Restore-StudioLock.ps1": {
+          "id": 875508625,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/Restore-StudioLock.ps1",
+          "sha256": "bd650a762ab69b2969883591725fadc63a7ecb95f75fce6e0b2faf61c6c103d0",
+          "size": 3864
+        },
+        "SHA256SUMS.txt": {
+          "id": 875508772,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/SHA256SUMS.txt",
+          "sha256": "683de6c87b59a6ef0c706afbc8202bbba6ed94ada4b6ff284d41bdba3543b5e7",
+          "size": 715
+        },
+        "studio.png": {
+          "id": 875508560,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        },
+        "StudioLock-Proof-of-Concept.md": {
+          "id": 875508720,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.12/StudioLock-Proof-of-Concept.md",
+          "sha256": "ac8401386e52695c173302e2498294a3f79088a9b59bffcca6f5e95a97dbced6",
+          "size": 5927
+        }
+      }
+    },
+    "src": {
+      "id": 480618281,
+      "published_at": "2026-12-13T17:00:39Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.12 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.12-source.zip": {
+          "id": 875508042,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-source.zip",
+          "sha256": "569a0a139a3e4f0aace1a6dcc68211300f6e3124be1b58530dd930096c3b0505",
+          "size": 1436861
+        },
+        "Jellyfin-Studio-0.2.0-exp.12-source.zip.sha256": {
+          "id": 875508151,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.12/Jellyfin-Studio-0.2.0-exp.12-source.zip.sha256",
+          "sha256": "4a96dd0402a8ba4621d127c9c9f429d1bf078fe5dc45a404a5ed355b84b1428e",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "9d83fe3b84583a6284d9848240ac93b3510baec2822b14818b5c01d24fedebab",
+      "dist": "988c1edde6349da10ff37d5727f10f15de1b39e50332acf8b150041d029cdcd8",
+      "src": "76a655f6871f39d64d53a2b3f11716b4cf3a7c43fd287aa9403a402a99af7674"
+    }
+  },
+  "v0.2.0-exp.11": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.11",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-for-Jellyfin-12.4.0.zip",
+      "checksum": "9cbd74e02664ccf49fbca55bd7fe9649",
+      "timestamp": "2026-12-13T14:59:54Z"
+    },
+    "dist": {
+      "id": 480561244,
+      "published_at": "2026-12-13T15:50:56Z",
+      "created_at": "2026-12-13T14:01:19Z",
+      "name": "Jellyfin Studio v0.2.0-exp.11",
+      "prerelease": true,
+      "commit": "48d69c05dfd9939e5aa207beef452130887b7ab8",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.11-for-Jellyfin-12.4.0.zip": {
+          "id": 875250295,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-for-Jellyfin-12.4.0.zip",
+          "sha256": "544221f8e050c46ea02bd2e6b887847414bd721ceb40948fe3db098add0675a7",
+          "size": 1416555
+        },
+        "Jellyfin-Studio-0.2.0-exp.11-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 875250343,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "bb8fb8aaebcec1e70a11e43c7a942633fa3a288935a794d53859166138fdccc5",
+          "size": 120
+        },
+        "Jellyfin-Studio-0.2.0-exp.11-release-notes.md": {
+          "id": 875250373,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-release-notes.md",
+          "sha256": "e7af133d3c21f71e6fa4ccd168326bcadb579595d5bb9c178342df51a8607e91",
+          "size": 1731
+        },
+        "studio.png": {
+          "id": 875250425,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.11/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 480561209,
+      "published_at": "2026-12-13T15:50:54Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.11 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.11-source.zip": {
+          "id": 875250123,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-source.zip",
+          "sha256": "770443539f4670d08ebfa4438c7fc8e60aef2dda65f4a16e17ad0db0b1b1ae47",
+          "size": 1410283
+        },
+        "Jellyfin-Studio-0.2.0-exp.11-source.zip.sha256": {
+          "id": 875250203,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.11/Jellyfin-Studio-0.2.0-exp.11-source.zip.sha256",
+          "sha256": "311390510b5095f3beaf2d0fe6151a1cb9f05e41e62fcccdee5d9391772a7af2",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "8a820c6c09c3fe4de972b9a068a34cd3c91e2ed015ef9da9a038079f2efebb17",
+      "dist": "e7af133d3c21f71e6fa4ccd168326bcadb579595d5bb9c178342df51a8607e91",
+      "src": "6fe9baeda9448ef8fd188cae1fb98e7bd81e2540ad72b0011988745c515a57be"
+    }
+  },
+  "v0.2.0-exp.10": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.10",
+      "targetAbi": "12.4.0.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.10/Jellyfin-Studio-0.2.0-exp.10-for-Jellyfin-12.4.0.zip",
+      "checksum": "c9cbf263436e2c03062a8497345d11b5",
+      "timestamp": "2026-12-13T03:47:45Z"
+    },
+    "dist": {
+      "id": 480472148,
+      "published_at": "2026-12-13T14:01:17Z",
+      "created_at": "2026-12-13T03:39:16Z",
+      "name": "Jellyfin Studio v0.2.0-exp.10",
+      "prerelease": true,
+      "commit": "8168b15793cdee8fbeb8bcda90da228ad3060dee",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.10-for-Jellyfin-12.4.0.zip": {
+          "id": 874845191,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.10/Jellyfin-Studio-0.2.0-exp.10-for-Jellyfin-12.4.0.zip",
+          "sha256": "6e353fb0161a357082b33217f462c1d2fb3501ebdd7d839a5132e644bb89e0fe",
+          "size": 1413474
+        },
+        "Jellyfin-Studio-0.2.0-exp.10-for-Jellyfin-12.4.0.zip.sha256": {
+          "id": 874845245,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.10/Jellyfin-Studio-0.2.0-exp.10-for-Jellyfin-12.4.0.zip.sha256",
+          "sha256": "aac5d4467f938f15ade3238060b7a899613303bef5a39c8d02c607542226c74b",
+          "size": 120
+        },
+        "release-notes.md": {
+          "id": 874845376,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.10/release-notes.md",
+          "sha256": "d7c11bb776d870660501578d2281113ca44d27bd2369d594d9634488fc8a2382",
+          "size": 1134
+        },
+        "studio.png": {
+          "id": 874845309,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.10/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 480472097,
+      "published_at": "2026-12-13T14:01:15Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.10 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.10-source.zip": {
+          "id": 874844988,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.10/Jellyfin-Studio-0.2.0-exp.10-source.zip",
+          "sha256": "6ebef99cc589c1c6c4c0858ecbb0fc0a89127a7801a77a377c21237f29560884",
+          "size": 1409512
+        },
+        "Jellyfin-Studio-0.2.0-exp.10-source.zip.sha256": {
+          "id": 874845048,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.10/Jellyfin-Studio-0.2.0-exp.10-source.zip.sha256",
+          "sha256": "961aff212ce22eb984aa1f30f1470728883ddd9893583cb11f9f9cd4dd1cf818",
+          "size": 107
+        }
+      }
+    },
+    "original": {
+      "catalog": "90ffef24de510fcf11ef99f837b55fe398a9e865881c369df1b7eb96137e2fb1",
+      "dist": "90ffef24de510fcf11ef99f837b55fe398a9e865881c369df1b7eb96137e2fb1",
+      "src": "efcebebeebc793393eafffabb58dbfc6b9e83de10bd540a20652bdcfb512ce2b"
+    }
+  },
+  "v0.2.0-exp.9": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.9",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.9/Jellyfin-Studio-0.2.0-exp.9-for-Jellyfin-12.1.0.zip",
+      "checksum": "7c3ccd60545d6792a02fb7e08413898d",
+      "timestamp": "2026-12-12T20:59:36Z"
+    },
+    "dist": {
+      "id": 480062149,
+      "published_at": "2026-12-13T03:39:13Z",
+      "created_at": "2026-12-12T20:28:54Z",
+      "name": "Jellyfin Studio v0.2.0-exp.9",
+      "prerelease": true,
+      "commit": "532431ddccf007223177c686b7d129dbb63536d9",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.9-for-Jellyfin-12.1.0.zip": {
+          "id": 872894297,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.9/Jellyfin-Studio-0.2.0-exp.9-for-Jellyfin-12.1.0.zip",
+          "sha256": "412b9b069de7a2a7a1ec66b9c947f49f1db7b1795f76cd4836c948e79c5e9dfd",
+          "size": 1413462
+        },
+        "Jellyfin-Studio-0.2.0-exp.9-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 872894345,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.9/Jellyfin-Studio-0.2.0-exp.9-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "e7842a276dbac05490d1af3bb4cb51f942ffa286327a2241381c750a2f2c724c",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 872894463,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.9/release-notes.md",
+          "sha256": "10c39a29c7923ad5e57d09e7de240ff6ea47d8c8f1f61d3e4cbf52b70809daf7",
+          "size": 1868
+        },
+        "studio.png": {
+          "id": 872894391,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.9/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 480062128,
+      "published_at": "2026-12-13T03:39:11Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.9 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.9-source.zip": {
+          "id": 872894166,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.9/Jellyfin-Studio-0.2.0-exp.9-source.zip",
+          "sha256": "4da8caf14c57d7dd4881cf8c173bd95a4339e5a821b8d4083c48035f5c37020d",
+          "size": 1405284
+        },
+        "Jellyfin-Studio-0.2.0-exp.9-source.zip.sha256": {
+          "id": 872894225,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.9/Jellyfin-Studio-0.2.0-exp.9-source.zip.sha256",
+          "sha256": "a9b21c92768bb2472631c17030ba6e3d7a043363a60ce42984074039a41dfad5",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "0c5352f8c62ba38b91c1d458a67ee7c953116f73f47d296075035d7d5f0d6b88",
+      "dist": "0c5352f8c62ba38b91c1d458a67ee7c953116f73f47d296075035d7d5f0d6b88",
+      "src": "3838f69f72a37813b4df63fef6462875e7286d3374b1d556c767e41ba1815ad6"
+    }
+  },
+  "v0.2.0-exp.8": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.8",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.8/Jellyfin-Studio-0.2.0-exp.8-for-Jellyfin-12.1.0.zip",
+      "checksum": "5e74cd2fc68b9d0a5fd3ae21605f1cfd",
+      "timestamp": "2026-12-12T20:02:50Z"
+    },
+    "dist": {
+      "id": 479811696,
+      "published_at": "2026-12-12T20:28:51Z",
+      "created_at": "2026-12-10T20:38:43Z",
+      "name": "Jellyfin Studio v0.2.0-exp.8",
+      "prerelease": true,
+      "commit": "121c4dd15a2ab7fd6e9ed5c9c773b6ee340bb466",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.8-for-Jellyfin-12.1.0.zip": {
+          "id": 871671645,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.8/Jellyfin-Studio-0.2.0-exp.8-for-Jellyfin-12.1.0.zip",
+          "sha256": "61a0e79f6060fb0ec9c386c7ee3f8b152b58b3cd509305e05718f21891b0798e",
+          "size": 1390936
+        },
+        "Jellyfin-Studio-0.2.0-exp.8-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 871671696,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.8/Jellyfin-Studio-0.2.0-exp.8-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "c7e1b2882c31d0678f4729439a539e4a89de290322ad7e2b7b14a7133c36db46",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 871671793,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.8/release-notes.md",
+          "sha256": "f7bd6320007cde21ece6c0549e7007a40afdf64fe6e35edc0cc2376d648889f5",
+          "size": 1750
+        },
+        "studio.png": {
+          "id": 871671729,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.8/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 479811653,
+      "published_at": "2026-12-12T20:28:49Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.8 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.8-source.zip": {
+          "id": 871671489,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.8/Jellyfin-Studio-0.2.0-exp.8-source.zip",
+          "sha256": "61054f999ff08a3392c9e81f2ed98b03523b8a91bd2a8c5e76f893e75f073e3d",
+          "size": 1384803
+        },
+        "Jellyfin-Studio-0.2.0-exp.8-source.zip.sha256": {
+          "id": 871671545,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.8/Jellyfin-Studio-0.2.0-exp.8-source.zip.sha256",
+          "sha256": "ba8355a5c3a707aba68d29cea0c2735fcff4bc472e4d2104cbfcf432ef94517f",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "8a1295cdd977e89de082d81c39c67b563246b040b4c499c67588a8b33a528bcd",
+      "dist": "8a1295cdd977e89de082d81c39c67b563246b040b4c499c67588a8b33a528bcd",
+      "src": "ca2408ed046ec7d855ef5de975c7909e413bdda0d26723994d697b3c9ba98536"
+    }
+  },
+  "v0.2.0-exp.7": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.7",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.7/Jellyfin-Studio-0.2.0-exp.7-for-Jellyfin-12.1.0.zip",
+      "checksum": "4394c69190e7e67a0b1525f77448fb51",
+      "timestamp": "2026-12-10T20:26:48Z"
+    },
+    "dist": {
+      "id": 477291576,
+      "published_at": "2026-12-10T20:38:41Z",
+      "created_at": "2026-12-10T04:22:55Z",
+      "name": "Jellyfin Studio v0.2.0-exp.7",
+      "prerelease": true,
+      "commit": "25a6223c48fcd00c073fa1d57b66a6d8695fadbd",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.7-for-Jellyfin-12.1.0.zip": {
+          "id": 862232806,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.7/Jellyfin-Studio-0.2.0-exp.7-for-Jellyfin-12.1.0.zip",
+          "sha256": "1492e687a6594014d2a2a67ab856fa9e8f633f333c4e3e29c0b1506533cb23e9",
+          "size": 1379470
+        },
+        "Jellyfin-Studio-0.2.0-exp.7-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 862232869,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.7/Jellyfin-Studio-0.2.0-exp.7-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "5e57c21f3e4235b31360e31d486c144e1dcf1a8628da7cdd135d3d5e6c1c6705",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 862232991,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.7/release-notes.md",
+          "sha256": "9332d3971da51f7b84c826ab410e16ecb85fe2bf327565f5c921d01d7de9771b",
+          "size": 1413
+        },
+        "studio.png": {
+          "id": 862232934,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.7/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 477291499,
+      "published_at": "2026-12-10T20:38:38Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.7 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.7-source.zip": {
+          "id": 862232573,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.7/Jellyfin-Studio-0.2.0-exp.7-source.zip",
+          "sha256": "4e4ebf73781bdca515fbe90ba874069e6aa5b1734580c6731858555341d322ba",
+          "size": 1372981
+        },
+        "Jellyfin-Studio-0.2.0-exp.7-source.zip.sha256": {
+          "id": 862232655,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.7/Jellyfin-Studio-0.2.0-exp.7-source.zip.sha256",
+          "sha256": "8e34c7f69d3dba2079732600f777ea4c07969f833c290640f202ae120657e444",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "f6070e9edeab3b044f642879f845e70958ff76f903c8d6f73d9995a631517f19",
+      "dist": "4acb15049475c15ed428e4bdfb3965d8dbfc298a70c7146da86652d3c6410803",
+      "src": "9ccf744d5049d7caad72d4ce4a2e562beb0b99fdf0e720e959913c4b803b317b"
+    }
+  },
+  "v0.2.0-exp.6": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.6",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.6/Jellyfin-Studio-0.2.0-exp.6-for-Jellyfin-12.1.0.zip",
+      "checksum": "e8f34ead71898909301b9ee0485928ed",
+      "timestamp": "2026-12-10T04:06:26Z"
+    },
+    "dist": {
+      "id": 476168820,
+      "published_at": "2026-12-10T04:22:53Z",
+      "created_at": "2026-12-10T03:27:48Z",
+      "name": "Jellyfin Studio v0.2.0-exp.6",
+      "prerelease": true,
+      "commit": "a8071af6497283026b017f5567718a54cc45988c",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.6-for-Jellyfin-12.1.0.zip": {
+          "id": 858640175,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.6/Jellyfin-Studio-0.2.0-exp.6-for-Jellyfin-12.1.0.zip",
+          "sha256": "78ea38d3bd51eb01c2d146b0dd5fabf531ebeb495aad31e4841fae12ea63714b",
+          "size": 1352367
+        },
+        "Jellyfin-Studio-0.2.0-exp.6-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 858640237,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.6/Jellyfin-Studio-0.2.0-exp.6-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "32d81a1cad91797aa35763b5beb43ad9a67a8da6ed48453228ca1bb0e0b32eca",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 858640372,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.6/release-notes.md",
+          "sha256": "ba751e2836b55ab29a50d7b799d44f6991a4ce5ad26e69a8b2d6d1941460b86e",
+          "size": 1399
+        },
+        "studio.png": {
+          "id": 858640296,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.6/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 476168784,
+      "published_at": "2026-12-10T04:22:50Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.6 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.6-source.zip": {
+          "id": 858640010,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.6/Jellyfin-Studio-0.2.0-exp.6-source.zip",
+          "sha256": "820022258e005b97772c5d9ee34d3e6edbf9887f7ac0925e959073bafaabcb48",
+          "size": 1350632
+        },
+        "Jellyfin-Studio-0.2.0-exp.6-source.zip.sha256": {
+          "id": 858640053,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.6/Jellyfin-Studio-0.2.0-exp.6-source.zip.sha256",
+          "sha256": "052a35e2a2f5e3bf619ea2995f108def5a63304f1e717ece260bf0e708471d2f",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "95bd3900b30964ca8f30d7f9fc0ca1cd76253b8c06ba279aad0bc0bb8a24d247",
+      "dist": "c9c227e92d76eceda2adc1f3b9f6ac006577ecf985cae00e73b6dbc5ff584900",
+      "src": "83f7be1e0456db1dddcb300c8e7970e012feb5aa0d18e6311abbaa8ac07892b4"
+    }
+  },
+  "v0.2.0-exp.5": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.5",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.5/Jellyfin-Studio-0.2.0-exp.5-for-Jellyfin-12.1.0.zip",
+      "checksum": "2653565376270d629b02b499022a9efd",
+      "timestamp": "2026-12-10T02:59:45Z"
+    },
+    "dist": {
+      "id": 476130598,
+      "published_at": "2026-12-10T03:27:45Z",
+      "created_at": "2026-12-10T01:06:46Z",
+      "name": "Jellyfin Studio v0.2.0-exp.5",
+      "prerelease": true,
+      "commit": "91ffeecd65200946114d8b0c77a7fa8ce25d4f70",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.5-for-Jellyfin-12.1.0.zip": {
+          "id": 858477245,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.5/Jellyfin-Studio-0.2.0-exp.5-for-Jellyfin-12.1.0.zip",
+          "sha256": "c867646e99ccf919a0121fd6724705e28824ae83333c6aa4f9aca080ca526a1f",
+          "size": 1346820
+        },
+        "Jellyfin-Studio-0.2.0-exp.5-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 858477299,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.5/Jellyfin-Studio-0.2.0-exp.5-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "2ff342d02d6ac11b4c2ece78fc0ec43c875b9b0b1e795d593a9465298a1f95c5",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 858477357,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.5/release-notes.md",
+          "sha256": "e4d88e288fc052f82a7cdcbaff010375a1f8850c5e1722f697d04f1d4ae8efb3",
+          "size": 1693
+        },
+        "studio.png": {
+          "id": 858477332,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.5/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 476130558,
+      "published_at": "2026-12-10T03:27:43Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.5 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.5-source.zip": {
+          "id": 858477132,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.5/Jellyfin-Studio-0.2.0-exp.5-source.zip",
+          "sha256": "57b360ee33ac28570f2f06f85d6f1f56db189baea87ae205151cf0322d239e09",
+          "size": 1344457
+        },
+        "Jellyfin-Studio-0.2.0-exp.5-source.zip.sha256": {
+          "id": 858477174,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.5/Jellyfin-Studio-0.2.0-exp.5-source.zip.sha256",
+          "sha256": "0892672cb56c9dd5836d4f726e3a0baff59f2585b5e7a6b6bc9e17557c4d0923",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "b7d9db9df7fdaddfafea61d263f36af3bb42d754955c68264b671b0507cf3543",
+      "dist": "b3f87690791a75080db3a10884874c5ad34e920732aa532b4925e6e47a25ba08",
+      "src": "fe0a145318459eb2975c727debd3a58d646d70f7d21beb2c99ce6007682198ee"
+    }
+  },
+  "v0.2.0-exp.4": {
+    "channel": "experimental",
+    "entry": {
+      "version": "0.2.0.4",
+      "targetAbi": "12.1.0",
+      "sourceUrl": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip",
+      "checksum": "7d7a67363e544f2a46518b0520b29727",
+      "timestamp": "2026-12-09T21:08:07Z"
+    },
+    "dist": {
+      "id": 476031445,
+      "published_at": "2026-12-10T01:06:43Z",
+      "created_at": "2026-12-09T20:18:41Z",
+      "name": "Jellyfin Studio v0.2.0-exp.4",
+      "prerelease": true,
+      "commit": "3252fde439e33f9d236ee0d399238baee3dbc0b3",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip": {
+          "id": 858044514,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip",
+          "sha256": "972b5a5c4c30ce7d7932aa4ac04432af3498f2c68c367cf79c4b8896387a5c24",
+          "size": 1346038
+        },
+        "Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip.sha256": {
+          "id": 858044548,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-for-Jellyfin-12.1.0.zip.sha256",
+          "sha256": "1d95cec3079b1069752d6ec5fc4a980743e2124d45e0ab6e74f5f837c1902d61",
+          "size": 119
+        },
+        "release-notes.md": {
+          "id": 858044679,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/release-notes.md",
+          "sha256": "08079ee0b60fe4d02e0e5ea21595f45700b5a6fe7217a9e034df3b5bcfe5b9bd",
+          "size": 2315
+        },
+        "studio.png": {
+          "id": 858044604,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Distribution/releases/download/v0.2.0-exp.4/studio.png",
+          "sha256": "2f9b5b1cb456d03e311ea4118b03f775d75d67bdb903227117adce6f815cd649",
+          "size": 1491955
+        }
+      }
+    },
+    "src": {
+      "id": 476031383,
+      "published_at": "2026-12-10T01:06:40Z",
+      "created_at": "2026-12-09T20:13:49Z",
+      "name": "Jellyfin Studio v0.2.0-exp.4 corresponding source",
+      "prerelease": true,
+      "commit": "9da7503f734d9fd34299c1f57b0ea6f56955b865",
+      "assets": {
+        "Jellyfin-Studio-0.2.0-exp.4-source.zip": {
+          "id": 858044294,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-source.zip",
+          "sha256": "6336ca5a179ac8b9929eb34b5bcd59d3fd65b0cad103955a53022c218f9174b3",
+          "size": 1336659
+        },
+        "Jellyfin-Studio-0.2.0-exp.4-source.zip.sha256": {
+          "id": 858044343,
+          "url": "https://github.com/djkt2067-byte/Jellyfin-Studio-Source/releases/download/v0.2.0-exp.4/Jellyfin-Studio-0.2.0-exp.4-source.zip.sha256",
+          "sha256": "c119ab60165b60a352cc2b81b90b13bb5517d820c73d174547cd303779e0dfe0",
+          "size": 106
+        }
+      }
+    },
+    "original": {
+      "catalog": "f8ad131845ad25ed9f3d3563f32b815278b6a3ade384d22d1af00901f291f16d",
+      "dist": "08430f99cc8579db5e79f2a986c0768cbe4673db7af9d6abf27f321abc0b71d9",
+      "src": "e9e6e816d24801ed89e1f541195eb132b09f579e9b09fec4029cb16b95465ce9"
+    }
+  }
+}

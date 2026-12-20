@@ -1,0 +1,215 @@
+{
+  "v0.1.1": {
+    "New Features": [
+      "Install from the stable or experimental feed and receive native Jellyfin updates."
+    ],
+    "Improvements": [
+      "Studio now includes artwork in the catalog and installed plugin list."
+    ],
+    "Security": [
+      "Verify manual downloads with the supplied SHA-256 checksum."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ],
+    "Important Notes": [
+      "On Windows, fully exit Jellyfin before replacing plugin files."
+    ]
+  },
+  "v0.2.0-exp.4": {
+    "New Features": [
+      "Schedule daily, weekly or batch premieres from private staging.",
+      "Review television inventory in the Library Completion Center."
+    ],
+    "Reliability": [
+      "Studio checks the copied video and requests library indexing before announcing availability."
+    ],
+    "Important Notes": [
+      "Use a test server. Keep private staging outside every scanned library.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ]
+  },
+  "v0.2.0-exp.5": {
+    "Bug Fixes": [
+      "Restore Premiere forms, calendars and completion results on Qt WebEngine 5.15.2.",
+      "Keep valid library, series and inventory selections during refresh."
+    ],
+    "Compatibility": [
+      "Tested with Jellyfin Media Player 1.12.0 for Windows.",
+      "Requires Jellyfin 12.1.0."
+    ],
+    "Important Notes": [
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ]
+  },
+  "v0.2.0-exp.6": {
+    "Improvements": [
+      "Open Studio modules from the redesigned administrator dashboard.",
+      "Browse completion cards with posters and library totals.",
+      "Refresh diagnostics independently of module navigation."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ],
+    "Important Notes": [
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ]
+  },
+  "v0.2.0-exp.7": {
+    "New Features": [
+      "Use dedicated workspaces and a guided premiere scheduler."
+    ],
+    "Improvements": [
+      "Browse inventory in list or grid view and edit it in a dialog."
+    ],
+    "Reliability": [
+      "Link a native series while preserving its custom inventory ID."
+    ],
+    "Important Notes": [
+      "Unnumbered specials and missing air dates may leave completion unverified.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ]
+  },
+  "v0.2.0-exp.8": {
+    "New Features": [
+      "Announce movies, series, seasons or episodes with an exact time, date, year or TBA.",
+      "Stage media on the destination drive outside scanned libraries."
+    ],
+    "Important Notes": [
+      "Keep the operations-before-exp8 snapshot, current ledger and staged files for rollback.",
+      "The old snapshot excludes later edits. Reconcile them before restoring it.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ]
+  },
+  "v0.2.0-exp.9": {
+    "New Features": [
+      "Upload multiple videos or artwork and preview announcements in the wizard.",
+      "Browse protected server folders and prefill details from linked Jellyfin items."
+    ],
+    "Improvements": [
+      "Review calendar dates and keep unverified inventory separate from missing episodes."
+    ],
+    "Important Notes": [
+      "Preserve configuration and staging on rollback. Exp.8 lacks the new presentation controls.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.1.0."
+    ]
+  },
+  "v0.2.0-exp.10": {
+    "Compatibility": [
+      "Rebuilt against Jellyfin 12.4 server interfaces.",
+      "Requires Jellyfin 12.4.0."
+    ],
+    "Important Notes": [
+      "Use the earlier build for 12.1. Keep your pre-upgrade server backup for recovery.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Improvements": [
+      "Adapt the optional viewer integration to the bundled Jellyfin Web 12.4 entry point."
+    ]
+  },
+  "v0.2.0-exp.11": {
+    "Bug Fixes": [
+      "Restore viewer rows on the bundled web entry point and after homepage rebuilds."
+    ],
+    "New Features": [
+      "Check whether Jellyfin already indexed a video without modifying it."
+    ],
+    "Important Notes": [
+      "Scanner exclusions cannot guarantee privacy. Keep unreleased media in protected staging.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.4.0."
+    ]
+  },
+  "v0.2.0-exp.12": {
+    "New Features": [
+      "Inspect stored files and recovery options in Premiere Protection.",
+      "Try StudioLock for eligible episodes in existing series and season directories."
+    ],
+    "Important Notes": [
+      "Automatic uses staging. StudioLock is opt-in and provides no encryption or access control.",
+      "Pause publication before reverting to exp.11. Preserve locked files and recovery records.",
+      "A batch can publish partially. Verify each file before retrying.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.4.0."
+    ]
+  },
+  "v0.2.0-exp.13": {
+    "Improvements": [
+      "Review local and UTC times, override dates and append episodes to an existing season.",
+      "See compact detail notices and scrollable viewer cards."
+    ],
+    "Important Notes": [
+      "Exp.12 cannot read Weekdays or Biweekly. Keep the operations-before-exp13 snapshot.",
+      "Reconcile later edits and releases before restoring an older ledger. Stay paused if unsure.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback.",
+      "StudioLock is experimental. Preserve recovery copies and the current ledger."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.4.0."
+    ]
+  },
+  "v0.2.0-exp.14": {
+    "Bug Fixes": [
+      "Fit artwork inside its frame and retire stale viewer cards."
+    ],
+    "Reliability": [
+      "Use the offline Windows helper to archive old plugin folders and verify the new version.",
+      "A version reminder waits for detectable playback to finish. It never reloads automatically."
+    ],
+    "Important Notes": [
+      "Reopen older viewer sessions after playback. Keep publication paused during rollback.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback.",
+      "StudioLock is experimental. Preserve recovery copies and the current ledger."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.4.0."
+    ]
+  },
+  "v0.2.0-exp.15": {
+    "Improvements": [
+      "Reuse existing season folders and review the full path for every file before saving.",
+      "Correct staged destinations without moving media or changing release dates.",
+      "Choose protected upload folders and separate movie, episode and season display windows."
+    ],
+    "Reliability": [
+      "Remove managed copies only after checksum, indexing and playback-source verification."
+    ],
+    "Important Notes": [
+      "Keep independent backups. Rollback cannot recreate cleaned staging copies.",
+      "Failed releases, private staging and StudioLock recovery copies retain their originals.",
+      "On Windows, fully exit Jellyfin before replacing plugin files.",
+      "Pause publication and back up settings, schedules and media before upgrade or rollback.",
+      "StudioLock is experimental. Preserve recovery copies and the current ledger."
+    ],
+    "Compatibility": [
+      "Requires Jellyfin 12.4.0."
+    ]
+  }
+}
